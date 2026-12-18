@@ -29,18 +29,13 @@ A bilingual (**AR/EN**) full-stack e-commerce web platform built with a focus on
 
 - **NTI (National Telecommunication Institute):** MEAN Stack training program
 - **Mansoura University — Faculty of Specific Education:**
- - Professional Diploma in Artificial Intelligence
- - B.Sc. in Computer Science
+  - Professional Diploma in Artificial Intelligence
+  - B.Sc. in Computer Science
 
 ---
-
 
 ## 📫 Contact
 
 - **Email:** [Yomna.mohamed.dev@gmail.com](mailto:Yomna.mohamed.dev@gmail.com)
 - **LinkedIn:** [linkedin.com/in/yomnamohammed-dev](https://www.linkedin.com/in/yomnamohammed-dev)
-- **GitHub:** [github.com/Yomnaaa1](https://github.com/Yomnaaa1)
-
-
-utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
 - **GitHub:** [github.com/Yomnaaa1](https://github.com/Yomnaaa1)

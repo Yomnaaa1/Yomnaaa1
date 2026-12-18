@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hi, I'm Yomna Mohamed
+# 👋 Hi, I'm Yomna Mohammed
 
 **Backend-Focused Full-Stack Developer | MEAN Stack**
 

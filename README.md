@@ -58,10 +58,6 @@ Bilingual (**AR/EN**) full-stack e-commerce platform with product catalog, searc
 Backend RESTful API designed for managing users, categories, products, orders, and business reports.
 - **Tech:** Node.js, Express.js, MongoDB, Mongoose, Postman.
 
-#### 🏨 Hotel Room Reservation System (Backend)
-Room booking API enforcing **non-overlapping daily reservations** and reliable availability validation logic.
-- **Tech:** Node.js, Express.js, MongoDB.
-
 #### 🎬 Admin-Moderated Content & Movies CRUD Apps
 Full backend systems featuring authentication, role-based moderation workflows, and structured database schemas.
 - **Tech:** Node.js, Express.js, MongoDB, Mongoose, EJS.
@@ -81,3 +77,4 @@ Full backend systems featuring authentication, role-based moderation workflows, 
 ![Yomna's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Yomnaaa1&show_icons=true&theme=tokyonight&hide_border=true)
 
 </div>
+

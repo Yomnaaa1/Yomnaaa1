@@ -2,7 +2,7 @@
 
 # ✨ Hello, I’m Yomna Mohamed ✨
 
-**Full-Stack Web Developer (Backend-Focused) • MEAN Stack & AI Diploma**
+**Full-Stack Web Developer (Backend-Focused) • MEAN Stack**
 
 [![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
 [![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)](https://expressjs.com/)
@@ -28,9 +28,7 @@ A bilingual (**AR/EN**) full-stack e-commerce web platform built with a focus on
 ## 🎓 Training & Education
 
 - **NTI (National Telecommunication Institute):** MEAN Stack training program
-- **Mansoura University — Faculty of Specific Education:**
-  - Professional Diploma in Artificial Intelligence
-  - B.Sc. in Computer Science
+- **Mansoura University — Faculty of Specific Education:** B.Sc. in Computer Science
 
 ---
 

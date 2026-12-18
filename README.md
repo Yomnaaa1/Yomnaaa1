@@ -58,9 +58,6 @@ Bilingual (**AR/EN**) full-stack e-commerce platform with product catalog, searc
 Backend RESTful API designed for managing users, categories, products, orders, and business reports.
 - **Tech:** Node.js, Express.js, MongoDB, Mongoose, Postman.
 
-#### 🎬 Admin-Moderated Content & Movies CRUD Apps
-Full backend systems featuring authentication, role-based moderation workflows, and structured database schemas.
-- **Tech:** Node.js, Express.js, MongoDB, Mongoose, EJS.
 
 ---
 
